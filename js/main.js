@@ -43,7 +43,7 @@ function Paciente(nombre, edad, rut, diagnostico) {
 // Función constructora para el objeto 'Consultorio'
 function Consultorio(nombre) {
   this.nombre = nombre;
-  this.pacientes = []; // Array para almacenar las instancias de Paciente
+  this.pacientes = []; // Array vacío para almacenar las instancias de Paciente
 }
 
 // Método en el 'prototype' de Consultorio para agregar y mostrar pacientes
