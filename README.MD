@@ -47,8 +47,8 @@ Sigue estos pasos para configurar y ejecutar el proyecto:
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone [URL_DE_TU_REPOSITORIO]
-    cd [nombre-del-repositorio]
+    git clone [https://github.com/Ardana98/PA_JavaScript.git]
+    cd [PA_JavaScript]
     ```
 
 2.  **Instalar dependencias:**
